@@ -78,6 +78,7 @@
 | shop.xn--lzsz44d.top | [shop.xn--lzsz44d.top](https://shop.xn--lzsz44d.top/) |
 | 数标标API | [api.ai-gaochao.cn](https://api.ai-gaochao.cn/) |
 | 书虫高速AI | [aispider.xyz](https://aispider.xyz/) |
+| 水果 AI 中转站 | [www.cscxigua.com](https://www.cscxigua.com/) |
 | 水龙头 | [faucet.openkey.cloud](https://faucet.openkey.cloud/) |
 | ShuiMux | [gpt.shuimux.ai](https://gpt.shuimux.ai/) |
 | 枢流云api | [shuliuyun.com](https://shuliuyun.com/) |
